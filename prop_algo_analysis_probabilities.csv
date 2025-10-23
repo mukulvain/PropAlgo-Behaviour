@@ -1,0 +1,17 @@
+feature,value,mean_prop_algo_proportion,sample_count
+spread_bin,wide,0.5102295766801547,30
+bid_level,nan,0.47584017989227795,795
+ask_level,nan,0.47584017989227795,795
+imbalance_bin,strong_buy,0.43638927740802835,279
+depth_level,high,0.4939301411226834,405
+spread_bin,nan,0.4945186703895234,466
+depth_level,medium,0.44096630333269893,295
+imbalance_bin,nan,0.5072933558564743,174
+spread_bin,tight,0.374930041555997,115
+depth_level,low,0.5070123829108185,95
+imbalance_bin,buy,0.4989322208179188,14
+spread_bin,medium,0.49849966867936873,56
+imbalance_bin,strong_sell,0.49582162252264955,92
+imbalance_bin,balanced,0.4895425523902119,208
+imbalance_bin,sell,0.49449283706413344,28
+spread_bin,very_tight,0.48052671162073324,128
